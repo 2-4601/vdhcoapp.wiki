@@ -43,3 +43,6 @@ Once you received our email, you just need to go to the VDH Settings page, there
 
 ![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/83c45b4e-2e4f-4b41-a2aa-c27c661c7c73)
 
+## Refund
+
+If, for any reason, you are not satisfied, you have one month after purchase to request a full refund.
