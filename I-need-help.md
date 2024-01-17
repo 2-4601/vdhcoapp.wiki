@@ -13,7 +13,7 @@ First of all, are you looking for one of these links? :
 
 The first thing to do is to search the user discussions to see if my problem has already been solved by another user.
 
-The forum is here : [🙏 Help and Q&A](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a).
+The forum is here : 🙏[Help and Q&A](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a).
 
 If you can't find an answer to your problem, you can **start a new Q&A post** (see below).
 
