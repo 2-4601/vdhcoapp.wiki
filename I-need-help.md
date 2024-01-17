@@ -37,6 +37,7 @@ In order to best help you, we need the most precise information you can share:
 - A clear description of the problem
 - If appropriate, a public link to a video about the problem. We will not use your credentials to connect to non-public sites.
 
+[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=help-and-q-a)
 
 # Contact
 
