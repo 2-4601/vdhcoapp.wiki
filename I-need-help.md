@@ -29,6 +29,8 @@ Important : **never paste your license key** in a public place like these thread
 
 If you have lost your license, you should be able to recover it here : [Recover license](https://www.downloadhelper.net/recover-license)
 
+[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=license-purchase-requests)
+
 ## Start a new Q&A post
 
 In order to best help you, we need the most precise information you can share:
