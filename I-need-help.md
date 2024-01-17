@@ -33,7 +33,7 @@ If you have lost your license, you should be able to recover it here : [Recover 
 
 In order to best help you, we need the most precise information you can share:
 
-- Your versions (VDH, CoApp, Operating System, Browser). If you don't know, there's an easy way, please [read this](my versions).
+- Your versions (VDH, CoApp, Operating System, Browser). If you don't know, there's an easy way, please [read this](Where-can-I-find-my-versions%3F).
 - A clear description of the problem
 - If necessary, a public link to a video about the problem. We will not use your credentials to connect to non-public sites.
 
