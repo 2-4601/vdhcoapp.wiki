@@ -41,3 +41,5 @@ In order to best help you, we need the most precise information you can share:
 # Contact
 
 If you purchased a license less 12 months ago, you can get email support from the support email address that you got in your registration mail.
+
+If you are contacting us for a partnership opportunity, please [use this link](https://www.downloadhelper.net/partnership).
