@@ -38,6 +38,6 @@ In order to best help you, we need the most precise information you can share:
 - If necessary, a public link to a video about the problem. We will not use your credentials to connect to non-public sites.
 
 
-## Contact
+# Contact
 
 If you purchased a license less 12 months ago, you can get email support from the support email address that you got in your registration mail.
