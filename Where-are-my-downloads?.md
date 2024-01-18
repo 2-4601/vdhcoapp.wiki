@@ -8,7 +8,7 @@ If you change it, don't forget to save your modifications with the button "Save"
 
 # Menu 
 
-Once your media has been downloaded, you can also open the media sub-menu, and click on "Open directory".
+Once your media has been downloaded, you can also open the media sub-menu, and click "Open directory".
 
 ![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/2b25ebb8-b605-4dc0-8197-932073474ce9)
 
