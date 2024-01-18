@@ -20,6 +20,8 @@ Install the extension for your browser(s) :
 - [Edge extension](https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper/jmkaglaafmhbcpleggkmaliipiilhldn)
 - [Chrome extension](https://chrome.google.com/webstore/detail/video-downloadhelper/lmjnegcaeklhafolokijcfjliaokphfk)
 
+If you are interested, [beta versions](Beta-versions) are also available.
+
 ## 2. The CoApp
 
 The CoApp is the same for all browsers : [it's here](https://www.downloadhelper.net/install-coapp).
