@@ -1,6 +1,6 @@
 # Default directory
 
-You can see and change the default directory where downloads arrive. It is in the settings page, third tab "Behavior".
+You can see and change the default directory where downloads arrive. It is in the settings page (see [Where are the settings?](Where-are-the-settings%3F)), third tab "Behavior".
 
 If you change it, don't forget to save your modifications with the button "Save" at the bottom right.
 
