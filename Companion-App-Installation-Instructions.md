@@ -27,3 +27,7 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 [![tar.bz2 ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.tar.bz2)
 
 ⚠️ Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
+
+### Source Code
+
+The coapp is an Open Source software. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
