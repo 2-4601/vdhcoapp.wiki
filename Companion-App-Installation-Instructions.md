@@ -8,7 +8,7 @@
 
 ## MacOS (MacOS 10.15 and above):
 - [Mac Apple M1](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-arm64-installer.pkg)
-- [Mac Intel](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-i686-installer.pkg)
+- [Mac Intel](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-x86_64-installer.pkg)
 - DMGs are [available here](https://github.com/aclap-dev/vdhcoapp/releases/latest) but you need to run the app at least once for it to register properly.
 
 ## Linux Ubuntu & Debian based:
