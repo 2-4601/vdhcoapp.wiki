@@ -5,7 +5,7 @@ If the coapp is not recognised by the extension, here are a few things you can t
 - Try the latest coapp. You will find the download links [here](https://www.downloadhelper.net/install-coapp-v2).
 - If you use Edge, make sure to install the addon from the Microsoft store, not the Google store. See relevant links [here](https://www.downloadhelper.net/install).
 
-## If you're reporting an issue, please read this first
+## If you're [reporting an issue](https://github.com/aclap-dev/video-downloadhelper/discussions), please read this first
 
 Make sure to read this document thoroughly. The answer of your problem is most likely in here. If you can't find a solution to your problem, please report it, and include these information:
 
@@ -25,7 +25,7 @@ If the download video is not valid or missing audio:
 - version of Video DownloadHelper addon
 - link to the page with the video
 
-## Windows CoApp not found by extension
+## Windows
 
 Make sure you use Windows 64 bits, with Firefox 64 bits, with CoApp 64 bits, or
 Windows 32 bits, with Firefox 32 bits, with CoApp 32 bits.
@@ -51,25 +51,21 @@ If this returns something, but it doesn't point to an existing file, re-install 
 If this return something, and it does point to an existing file, your Firefox might be using
 the wrong architecture.
 
-## Windows Antivirus
+## Windows - Antivirus
 
 It's possible that your Antivirus blocks the CoApp. Sadly, Antivirus can be overly protective. Our application is OpenSource, and not malicious in any way, you can look at the source code [right here](https://github.com/aclap-dev/vdhcoapp). Video Downloadhelper has been validated by Google, Microsoft and Mozilla organizations. We recommend either:
 
 - using the [Microsoft Antivirus](https://www.microsoft.com/en-us/windows/comprehensive-security) - it is free and [recommended by Microsoft](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/why-use-microsoft-defender-antivirus?view=o365-worldwide);
 - or allowing the CoApp (you'll need to allow the 3 ".exe" files located in the installation directory).
 
-## Windows Installation Error
+## Windows - Installation Error
 
 If you're getting an error during installation, try installing after closing your browser (Firefox, Chrome, Edge).
 
-## Windows 7
-
-We have dedicated builds for Windows 7. You will find the download links [here](https://www.downloadhelper.net/install-coapp-v2). **Make sure to install the Windows 7 version** (_vdhcoapp-xxx-win7-x86_64-installer.exe_).
-
 ## Mac
 
-After install, start the coapp (only one time after intallation), this should re-register the app in the relevant browsers.
-If you use an old version of MacOS, [see this](https://github.com/aclap-dev/vdhcoapp/issues/190).
+After install, start the coapp (only one time after installation), this should re-register the app in the relevant browsers.
+If you use an old version of MacOS, [see this](https://github.com/aclap-dev/video-downloadhelper/discussions/1).
 
 ## Ubuntu (and Flatpak / Snap based systems)
 
