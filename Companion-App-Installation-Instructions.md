@@ -14,13 +14,11 @@ If the app is not recognized by the extension, please read [the troubleshooting 
 
 If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg). For MacOS < 10.15, [see this post](https://github.com/aclap-dev/video-downloadhelper/discussions/1).
 
-### Download for Linux Ubuntu & Debian based
-
+### Download for Linux
 
 [![.deb 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-x86_64.deb)
 [![.deb 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.deb)
 [![.deb ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.deb)
-
 
 [![tar.bz2 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-x86_64.tar.bz2)
 [![tar.bz2 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.tar.bz2)
