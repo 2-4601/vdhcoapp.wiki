@@ -16,17 +16,14 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 
 ### Download for Linux Ubuntu & Debian based
 
-If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized).
 
 [![.deb 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-x86_64.deb)
 [![.deb 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.deb)
 [![.deb ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.deb)
 
 
-### Download Linux tarballs
-
 [![tar.bz2 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-x86_64.tar.bz2)
 [![tar.bz2 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.tar.bz2)
 [![tar.bz2 ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.tar.bz2)
 
-Run `./vdhcoapp install` (**not as root**) after extracting the binaries.
+If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized). Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
