@@ -24,7 +24,7 @@ If you are interested, [beta versions](Beta-versions) are also available.
 
 ## 2. The CoApp
 
-The CoApp is the same for all browsers : [it's here](Companion-App-Installation-Instructions).
+The CoApp is the same for all browsers : [it's here](CoApp-Installation).
 
 # Go Premium
 
