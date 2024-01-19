@@ -1,4 +1,4 @@
-If the app is not recognized by the extension, please read [the troubleshooting section](CoApp-not-recognized).
+🚨 If the app is not recognized by the extension, please read [the troubleshooting section](CoApp-not-recognized).
 
 ### Download for Windows
 
