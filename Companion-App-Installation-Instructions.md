@@ -23,6 +23,6 @@
 - [tar.bz2 i686](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.tar.bz2)
 - [tar.bz2  ARM](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.tar.bz2)
 
-# If the app is not recognaized by the extension
+# If the app is not recognized by the extension
 
 Please read [the troubleshooting section](CoApp-not-recognized).
