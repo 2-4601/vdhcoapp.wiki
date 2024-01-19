@@ -18,7 +18,7 @@
 - [Deb ARM](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.deb)
 
 ## Linux tarballs:
-- run `./vdhcoapp install` after extracting the binaries. If the app is not recognized, please read [the troubleshooting section](CoApp-not-recognized).
+- run `./vdhcoapp install` (**not as root**) after extracting the binaries. If the app is not recognized, please read [the troubleshooting section](CoApp-not-recognized).
 - [tar.bz2 x86_64](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-x86_64.tar.bz2) (recommended)
 - [tar.bz2 i686](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.tar.bz2)
 - [tar.bz2  ARM](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.tar.bz2)
