@@ -12,6 +12,8 @@ If the app is not recognized by the extension, please read [the troubleshooting 
 [![MacOS Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-arm64-installer.pkg)
 [![MacOS Intel](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-x86_64-installer.pkg)
 
+If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg).
+
 ### Download for Linux Ubuntu & Debian based:
 
 If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized).
