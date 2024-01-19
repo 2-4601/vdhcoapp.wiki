@@ -2,6 +2,8 @@ If the app is not recognized by the extension, please read [the troubleshooting 
 
 ### Download for Windows
 
+⚠️ Make sure to close Firefox before installing the Companion App.
+
 [![Windows 8, 10, 11](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=windows&label=Windows%208%2C%2010%2C%2011&labelColor=blue)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-windows-x86_64-installer.exe)
 [![Windows 8, 10, 11](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=windows&label=Windows%208%2C%2010%2C%2011&labelColor=blue)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-windows-i686-installer.exe)
 [![Windows 7](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=windows95&label=Windows%207&labelColor=darkgreen)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-win7-x86_64-installer.exe)
@@ -24,4 +26,6 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 [![tar.bz2 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-i686.tar.bz2)
 [![tar.bz2 ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-linux-aarch64.tar.bz2)
 
-If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized). Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
+⚠️ If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized).
+
+⚠️ Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
