@@ -7,14 +7,14 @@ If the app is not recognized by the extension, please read [the troubleshooting 
 [![Windows 7](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=windows95&label=Windows%207&labelColor=darkgreen)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-win7-x86_64-installer.exe)
 [![Windows 7](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=windows95&label=Windows%207&labelColor=darkgreen)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-win7-i686-installer.exe)
 
-### Download for MacOS 10.15 and above:
+### Download for MacOS 10.15 and above
 
 [![MacOS Intel](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-x86_64-installer.pkg)
 [![MacOS Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-2.0.10-mac-arm64-installer.pkg)
 
 If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg).
 
-### Download for Linux Ubuntu & Debian based:
+### Download for Linux Ubuntu & Debian based
 
 If you're using Flatpak or any sandboxing systems, please read [the troubleshooting section](CoApp-not-recognized).
 
