@@ -2,7 +2,7 @@
 
 ### Download for Windows
 
-⚠️ Make sure to close Firefox before installing the Companion App.
+⚠️ Make sure to close your browser before upgrading the Companion App.
 
 [![Windows 8, 10, 11](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=windows&label=Windows%208%2C%2010%2C%2011&labelColor=blue)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-windows-x86_64-installer.exe)
 [![Windows 8, 10, 11](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=windows&label=Windows%208%2C%2010%2C%2011&labelColor=blue)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-windows-i686-installer.exe)
