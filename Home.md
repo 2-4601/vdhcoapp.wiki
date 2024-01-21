@@ -16,15 +16,21 @@ You have 2 quick installations to do:
 
 Install the extension for your browser(s) :
 
-- [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/) 
-- [Edge extension](https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper/jmkaglaafmhbcpleggkmaliipiilhldn)
-- [Chrome extension](https://chrome.google.com/webstore/detail/video-downloadhelper/lmjnegcaeklhafolokijcfjliaokphfk)
+[![Download For Firefox](https://img.shields.io/amo/dw/video-downloadhelper?style=for-the-badge&label=Download%20For%20Firefox&labelColor=red&logo=Firefox&logoColor=white)](https://addons.mozilla.org/firefox/addon/video-downloadhelper)
 
-If you are interested, [beta versions](Beta-versions) are also available.
+[![Download For Chrome](https://img.shields.io/chrome-web-store/users/lmjnegcaeklhafolokijcfjliaokphfk?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=blue&label=Download%20For%20Chrome)](https://chrome.google.com/webstore/detail/video-downloadhelper/lmjnegcaeklhafolokijcfjliaokphfk)
+
+[![Download For Edge](https://img.shields.io/badge/Download_For_Edge-purple?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper/jmkaglaafmhbcpleggkmaliipiilhldn)
+
+If you are interested, Beta versions are also available.
+
+[![Become a beta tester](https://img.shields.io/badge/become_a_beta_tester-yellow?style=for-the-badge&logoColor=yellow)](https://github.com/aclap-dev/video-downloadhelper/wiki/Beta-versions/)
 
 ## 2. The CoApp
 
-The CoApp is the same for all browsers : [it's here](CoApp-Installation).
+The CoApp is the same for all browsers:
+
+[![Download CoApp](https://img.shields.io/badge/download-coapp-orange?style=for-the-badge&logoColor=orange)](https://github.com/aclap-dev/video-downloadhelper/wiki/CoApp-Installation)
 
 # Go Premium
 
