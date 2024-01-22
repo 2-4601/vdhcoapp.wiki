@@ -16,7 +16,7 @@ If the app is not recognized:
 - OS 64bits or 32bits
 - Link to the coapp you installed
 - On Mac, the output of `/Applications/net.downloadhelper.coapp.app/Contents/MacOS/vdhcoapp --info`
-- On Windows, open a CMD shell, go to the install directory, and type `./vdhcoapp.exe --info`
+- On Windows, open a CMD shell, go to the install directory, and type `vdhcoapp.exe --info`
 - On Linux, your sandbox mechanism (if any): flatpak/snap/…
 - On Linux, the output of `/opt/vdhcoapp/vdhcoapp --info`
 
