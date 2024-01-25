@@ -1,3 +1,5 @@
+⚠️⚠️⚠️ We are aware of an issue with Firefox 122 on Ubuntu. We are working on it. [More info here](https://github.com/aclap-dev/video-downloadhelper/discussions/12). ⚠️⚠️⚠️
+
 # DownloadHelper CoApp - Troubleshooting
 
 If the coapp is not recognised by the extension, here are a few things you can try:
