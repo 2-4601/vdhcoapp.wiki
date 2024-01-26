@@ -24,7 +24,7 @@ Click it to be offered a choice of alternative actions:
 
 Check the "Use this action as default" checkbox if you want this action as default when you click an entry.
 
-At the bottom of our popup window you will find other features on the left and an access to the settings page on the right.
+At the bottom of our panel you will find other features on the left and an access to the settings page on the right.
 
 ![entries4_hr](https://github.com/aclap-dev/video-downloadhelper/assets/368367/d61940ba-6459-40ca-90c0-2fdd7e84c17f)
 
