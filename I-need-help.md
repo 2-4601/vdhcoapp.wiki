@@ -13,7 +13,7 @@ First of all, are you looking for one of these links? :
 
 The first thing to do is to search the user discussions to see if my problem has already been solved by another user.
 
-The forum is here : 🙏[Help and Q&A](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a).
+The forum is here : 🙏[Help and Q&A](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a) (you might want to [create a Github account first](https://github.com/signup)).
 
 If you can't find an answer to your problem, you can **start a new Q&A post** (see below).
 
@@ -23,7 +23,7 @@ Developers and support staff can take part in these discussions.
 
 ## License problem
 
-If you have a license issue, please use this forum section : 🧻[License & Purchase requests](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/license-purchase-requests)
+If you have a license issue, please use this forum section : 🧻[License & Purchase requests](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/license-purchase-requests) (you might want to [create a Github account first](https://github.com/signup)).
 
 Important : **never paste your license key** in a public place like these threads. If you need it, just paste the last 10 characters, it will suffice to help you. We will probably reply in private.
 
@@ -39,7 +39,7 @@ In order to best help you, we need the most precise information you can share:
 - A clear description of the problem
 - If appropriate, a public link to a video about the problem. We will not use your credentials to connect to non-public sites.
 
-[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=help-and-q-a)
+[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=help-and-q-a) (you might want to [create a Github account first](https://github.com/signup))
 
 # Contact
 
