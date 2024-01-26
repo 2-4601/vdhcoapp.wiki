@@ -4,7 +4,7 @@ Now that Video DownloadHelper is installed, you can see a new icon in your brows
 
 If you don't see it, it's probably just because you need to [pin it](Lost-icon).
 
-The icon gets colored to indicate that some videos have been detected in the current tab:
+The icon gets coloured to indicate that some videos have been detected in the current tab:
 
 ![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/47661ec9-2eb9-4d58-8906-df920e87d518)
 
