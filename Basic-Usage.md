@@ -14,7 +14,7 @@ The icon gets coloured to indicate that some videos have been detected in the cu
 When you click on the icon with videos detected in the current tab, a panel opens showing one or several entries:
 
 <p align="center">
-<img src="![entries1_hr](https://github.com/aclap-dev/video-downloadhelper/assets/368367/8281e4d5-53a6-4efe-bbe4-bc466a80a0df">
+<img src="(https://github.com/aclap-dev/video-downloadhelper/assets/368367/8281e4d5-53a6-4efe-bbe4-bc466a80a0df">
 </p>
 
 Generally, clicking an entry starts the download of the corresponding video. But this may change according to your settings, or if the video has already been downloaded, it will start playing in your default system player.
