@@ -1,6 +1,6 @@
 # Default directory
 
-You can see and change the default directory where downloads arrive. It is in the settings page (see [Where are the settings?](Where-are-the-settings%3F)), third tab "Behavior".
+You can see and change the default directory where downloads are downloaded. It is in the settings page (see [Where are the settings?](Where-are-the-settings%3F)), third tab "Behavior".
 
 By default, the download directory is "dwhelper" at the root of your user directory.
 
