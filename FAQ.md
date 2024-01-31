@@ -34,11 +34,11 @@ Unfortunately no, sorry. The temporary .part file contains the audio/video raw d
 
 # Why don't I see the Video DownloadHelper 3 balls icon in the toolbar ?
 
-First make sure, Video DownloadHelper is really installed in your browser. On Firefox, click the 3-stripes icon at the top right then click Add-ons, on Chrome, click the 3-dots icon at the top right then click More Tools > Extensions. If you cannot see the extension, [(re)install it](https://github.com/aclap-dev/video-downloadhelper/wiki#1-the-extension)
+If Video DownloadHelper is installed, the icon may just have been hidden from the toolbar. Just [pin it](Lost-icon).
+
+In other cases, first make sure, Video DownloadHelper is really installed in your browser. On Firefox, click the 3-stripes icon at the top right then click Add-ons, on Chrome, click the 3-dots icon at the top right then click More Tools > Extensions. If you cannot see the extension, [(re)install it](https://github.com/aclap-dev/video-downloadhelper/wiki#1-the-extension)
 
 If you are on Chrome, in an incognito window, you need to perform a specific action once to make the extension available: click the 3-dots icon at the top right then click More Tools > Extensions, pick Video DownloadHelper and tick checkbox Allow in incognito.
-
-If Video DownloadHelper is installed, the icon may just have been hidden from the toolbar. Just [pin it](Lost-icon).
 
 If the former did not help, please check the [support forum](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a)
 
