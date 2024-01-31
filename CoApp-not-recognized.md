@@ -74,6 +74,7 @@ First, make sure Ubuntu and Firefox are up to date. Firefox 122 on Ubuntu 22.04 
 Most of the time, the issue is a missed prompt. Firefox should have showed you a prompt to allow the coapp to communicate with the extension. Some people miss the prompt, or the prompt just never shows up. There's no user interface to change that setting. To solve this, run these commands (even if you don't use Flatpak):
 
 ```
+/opt/vdhcoapp/vdhcoapp install # (not as root! Don't use sudo)
 sudo apt-get install -y flatpak
 flatpak permission-set webextensions net.downloadhelper.coapp snap.firefox yes
 ```
