@@ -1,3 +1,9 @@
+Some operations required by Video DownloadHelper cannot be performed from within the browser. In order to be able to still do the job, the add-on relies on our external application that is called transparently. We call it the Companion Application (CoApp).
+
+The Companion App is an Open Source software. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
+
+---
+
 🚨🚨🚨 If the app is not recognized by the extension, please read [the troubleshooting section](CoApp-not-recognized). 🚨🚨🚨
 
 ### Download for Windows
@@ -31,7 +37,3 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 [![tar.bz2 ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-aarch64.tar.bz2)
 
 ⚠️ Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
-
-### Source Code
-
-The coapp is an Open Source software. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
