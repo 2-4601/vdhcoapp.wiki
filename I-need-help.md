@@ -27,6 +27,8 @@ If you have lost your license, you should be able to recover it here : [Recover 
 
 If you have a license or purchase issue, please do not share private information on our forums. Send us an email at _licenses@downloadhelper.net_.
 
+If it is an old Chrome license missing key issue, [here is the solution](Old-Chrome-licenses-(key-missing)).
+
 ## Start a new Q&A post
 
 In order to best help you, we need the most precise information you can share:
