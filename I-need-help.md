@@ -23,13 +23,9 @@ Developers and support staff can take part in these discussions.
 
 ## License problem
 
-If you have a license issue, please use this forum section : 🧻[License & Purchase requests](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/license-purchase-requests) (you might want to [create a Github account first](https://github.com/signup)).
-
-Important : **never paste your license key** in a public place like these threads. If you need it, just paste the last 10 characters, it will suffice to help you. We will probably reply in private.
-
 If you have lost your license, you should be able to recover it here : [Recover license](https://www.downloadhelper.net/recover-license)
 
-[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=license-purchase-requests)
+If you have a license or purchase issue, please do not share private information on our forums. Send us an email at _licenses@downloadhelper.net_.
 
 ## Start a new Q&A post
 
