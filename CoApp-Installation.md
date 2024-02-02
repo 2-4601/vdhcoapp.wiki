@@ -16,7 +16,9 @@
 
 If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg).
 
-For older Mac (< 10.15), [use this link](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac13-x86_64-installer.pkg).
+### Download for MacOS 10.13 & 10.14
+
+[![Old MacOS](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=Old%20MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac13-x86_64-installer.pkg)
 
 ### Download for Linux
 
