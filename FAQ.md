@@ -54,9 +54,7 @@ License keys are relevant on the Firefox, Edge and Chrome versions. Check[ https
 
 Please note that licenses for Chrome, Firefox and Edge cannot be used interchangeably. In other words, a VDH/Chrome license won't work on VDH/Firefox nor VDH/Edge and the other way around.
 
-For any othe question about licenses please use our [dedicated forum](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/license-purchase-requests).
-
-[Go to discussion](https://groups.google.com/d/msg/video-downloadhelper-q-and-a/RtbjHuw2kM0/HLqSGGEZCQAJ)
+For any other questions about licenses [please contact us](https://github.com/aclap-dev/video-downloadhelper/wiki/I-need-help#license-problem).
 
 ### I cannot find an answer to my question in this FAQ. What do i do ?
 
