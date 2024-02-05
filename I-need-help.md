@@ -9,7 +9,7 @@ First of all, are you looking for one of these links? :
 - Companion App all versions: [GitHub repository](https://github.com/mi-g/vdhcoapp/releases/)
 - Companion App: [What to do if not recognized](https://github.com/aclap-dev/vdhcoapp/#troubleshooting)
 
-# Forum
+## Forum
 
 The first thing to do is to search the user discussions to see if my problem has already been solved by another user.
 
@@ -21,14 +21,6 @@ In the past we used a [Google Group](https://groups.google.com/g/video-downloadh
 
 Developers and support staff can take part in these discussions.
 
-## License problem
-
-If you have lost your license, you should be able to recover it here : [Recover license](https://www.downloadhelper.net/recover-license)
-
-If you have a license or purchase issue, please do not share private information on our forums. Send us an email at _licenses@downloadhelper.net_.
-
-If it is an old Chrome license missing key issue, [here is the solution](Old-Chrome-licenses-(key-missing)).
-
 ## Start a new Q&A post
 
 In order to best help you, we need the most precise information you can share:
@@ -37,7 +29,16 @@ In order to best help you, we need the most precise information you can share:
 - A clear description of the problem
 - If appropriate, a public link to a video about the problem. We will not use your credentials to connect to non-public sites.
 
-[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=help-and-q-a) (you might want to [create a Github account first](https://github.com/signup))
+[Start your post](https://github.com/aclap-dev/video-downloadhelper/discussions/new?category=help-and-q-a) (you might want to [create a Github account first](https://github.com/signup)).
+
+## License problem
+
+If you have lost your license, you should be able to recover it here : [Recover license](https://www.downloadhelper.net/recover-license)
+
+If you have a license or purchase issue, please do not share private information on our forums. Send us an email at _licenses@downloadhelper.net_.
+
+If it is an old Chrome license missing key issue, [here is the solution](Old-Chrome-licenses-(key-missing)).
+
 
 # Contact
 
