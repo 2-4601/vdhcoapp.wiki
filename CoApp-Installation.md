@@ -37,3 +37,5 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 [![tar.bz2 ARM](https://img.shields.io/badge/ARM-grey?style=for-the-badge&logo=linux&logoColor=white&label=.tar.bz2&labelColor=purple)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-aarch64.tar.bz2)
 
 ⚠️ Run `./vdhcoapp install` (**not as root**) after extracting the binaries (not necessary for .deb).
+
+We also have Linux packages that use the system ffmpeg (regular packages come with a prebuilt ffmpeg). These are for advanced users and are available as "noffmpeg" builds [here](https://github.com/aclap-dev/vdhcoapp/releases/latest).
