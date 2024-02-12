@@ -8,7 +8,7 @@ Effective beta testing relies on user feedback. We encourage beta testers to rep
 
 [![Beta For Firefox](https://img.shields.io/badge/Beta_For_Firefox-red?style=for-the-badge&logo=firefox&logoColor=white)](https://downloadhelper.net/data/vdh-mozilla-beta-latest.xpi)
 
-[![Beta For Chrome](https://img.shields.io/chrome-web-store/users/pfoiagbblcbmognbkekfpodpidedkmcc?style=for-the-badge&label=Beta%20For%20Chrome&logo=googlechrome&logoColor=white&labelColor=blue)](https://chromewebstore.google.com/detail/video-downloadhelper-beta/pfoiagbblcbmognbkekfpodpidedkmcc)
+[![Beta For Chrome](https://img.shields.io/badge/Beta_For_Chrome-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/video-downloadhelper-beta/pfoiagbblcbmognbkekfpodpidedkmcc)
 
 [![Beta For Edge](https://img.shields.io/badge/Beta_For_Edge-purple?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper-beta/fojefjolbhfidomcaelhceoldmmpcaga)
 
