@@ -2,7 +2,7 @@ Some operations required by Video DownloadHelper cannot be performed from within
 
 The Companion App is an Open Source software. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
 
-Current version: https://img.shields.io/github/v/release/aclap-dev/vdhcoapp?style=for-the-badge
+![](https://img.shields.io/github/v/release/aclap-dev/vdhcoapp?style=for-the-badge)
 
 ---
 
