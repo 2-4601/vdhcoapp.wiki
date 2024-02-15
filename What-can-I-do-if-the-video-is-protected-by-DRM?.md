@@ -1,5 +1,5 @@
-Sorry, there's nothing you can do.
+Video DRM (Digital Rights Management) safeguards copyrighted video content by encrypting files and controlling access, preventing unauthorized copying and distribution.
 
-Video DownloadHelper cannot and will never try to break [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protections. 
+If you encounter this type of content, there's nothing you can do. Video DownloadHelper cannot and will never try to break [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protections. 
 
-We'll stay on the legal side.
+We stay on the legal side.
