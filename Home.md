@@ -16,7 +16,7 @@ You have 2 quick installations to do:
 
 Install the extension for your browser(s) :
 
-[![Download For Firefox](https://img.shields.io/amo/dw/video-downloadhelper?style=for-the-badge&label=Download%20For%20Firefox&labelColor=red&logo=Firefox&logoColor=white)](https://addons.mozilla.org/firefox/addon/video-downloadhelper)
+[![Download For Firefox](https://img.shields.io/badge/Download_For_Firefox-red?style=for-the-badge&logo=firefox&logoColor=white)](https://addons.mozilla.org/firefox/addon/video-downloadhelper)
 
 [![Download For Chrome](https://img.shields.io/badge/Download_For_Chrome-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chrome.google.com/webstore/detail/video-downloadhelper/lmjnegcaeklhafolokijcfjliaokphfk)
 
