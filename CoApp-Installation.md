@@ -33,7 +33,6 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 We recommend to run this:
 
 ```
-sudo apt install flatpak # not necessary if you don't use Ubuntu
 curl -sSLf https://github.com/aclap-dev/vdhcoapp/releases/latest/download/install.sh | bash
 ```
 
