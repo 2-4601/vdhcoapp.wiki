@@ -1,0 +1,7 @@
+In some rare cases, antiviruses flag the CoApp. This is a false positive. You don't have to trust our word for it: this software is OpenSource, anyone can look at the source code. See for yourself: https://github.com/aclap-dev/vdhcoapp/. You can build it yourself if you have no trust in our builds.
+
+_If you encounter an antivirus issue, you need to allow the .exe files to be executed, and also allow TCP connections from these .exe files._
+
+And allow us to be blunt here: the only antivirus that is not a scam is [Microsoft Defender](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-antivirus-windows?view=o365-worldwide). It is is more advanced, it's built in Windows, **by Microsoft**, and it's free. I worked at Mozilla on Firefox for 10+ years, and Avast, Norton and all have just been a pain to deal with, with literally zero benefits for the user compared to the builtin Windows antivirus. [Here is another Mozilla developer explaining why all antivirus are bad (except the one built in Windows)](https://robert.ocallahan.org/2017/01/disable-your-antivirus-software-except.html).
+
+Our recommendation: delete your antivirus and make sure to enable [windows defender](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-antivirus-windows?view=o365-worldwide) (and it's probably already active anyway).
