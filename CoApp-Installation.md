@@ -30,17 +30,17 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 
 ## Download for Linux
 
-All you need to do is run this commend:
+All you need to do is run this command in a terminal:
 
+----
 ```
 curl -sSLf https://github.com/aclap-dev/vdhcoapp/releases/latest/download/install.sh | bash
 ```
+----
 
 This command will download and install (or update) the coapp.
 
----
-
-If you prefer manual install:
+If you prefer to do a manual install:
 
 [![.deb 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-x86_64.deb)
 [![.deb 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-i686.deb)
