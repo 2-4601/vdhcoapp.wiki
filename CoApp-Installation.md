@@ -30,13 +30,13 @@ If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhco
 
 ## Download for Linux
 
-We recommend to run this:
+All you need to do is run this commend:
 
 ```
 curl -sSLf https://github.com/aclap-dev/vdhcoapp/releases/latest/download/install.sh | bash
 ```
 
-This will download and install the CoApp and register it in the relevant browser.
+This command will download and install (or update) the coapp.
 
 ---
 
