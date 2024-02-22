@@ -8,7 +8,7 @@ The Companion App is an Open Source software. You can find the code [here](https
 
 🚨🚨🚨 If the app is not recognized by the extension, please read [the troubleshooting section](CoApp-not-recognized). 🚨🚨🚨
 
-### Download for Windows
+## Download for Windows
 
 ⚠️ Make sure to close your browser before upgrading the Companion App.
 
@@ -17,18 +17,31 @@ The Companion App is an Open Source software. You can find the code [here](https
 [![Windows 7](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=windows95&label=Windows%207&labelColor=darkgreen)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-win7-x86_64-installer.exe)
 [![Windows 7](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=windows95&label=Windows%207&labelColor=darkgreen)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-win7-i686-installer.exe)
 
-### Download for MacOS 10.15 and above
+## Download for MacOS 10.15 and above
 
 [![MacOS Intel](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac-x86_64-installer.pkg)
 [![MacOS Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac-arm64-installer.pkg)
 
 If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg).
 
-### Download for MacOS 10.14
+## Download for MacOS 10.14
 
 [![Old MacOS](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=Old%20MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac13-x86_64-installer.pkg)
 
-### Download for Linux
+## Download for Linux
+
+We recommend to run this:
+
+```
+sudo apt install flatpak # not necessary if you don't use Ubuntu
+curl -sSLf https://github.com/aclap-dev/vdhcoapp/releases/latest/download/install.sh | bash
+```
+
+This will download and install the CoApp and register it in the relevant browser.
+
+---
+
+If you prefer manual install:
 
 [![.deb 64bits](https://img.shields.io/badge/64bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-x86_64.deb)
 [![.deb 32bits](https://img.shields.io/badge/32bits-grey?style=for-the-badge&logo=ubuntu&logoColor=white&label=.deb&labelColor=orange)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-linux-i686.deb)
