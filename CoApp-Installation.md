@@ -1,6 +1,6 @@
 Some operations required by Video DownloadHelper cannot be performed from within the browser. In order to be able to still do the job, the add-on relies on our external application that is called transparently. We call it the Companion Application (CoApp).
 
-The Companion App is an Open Source software. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
+**It it safe?** Yes! And you don't only trust our words: the Companion App is an Open Source software. It means anyone can read the source code of the app. You can find the code [here](https://github.com/aclap-dev/vdhcoapp/).
 
 ![](https://img.shields.io/github/v/release/aclap-dev/vdhcoapp?style=for-the-badge)
 
