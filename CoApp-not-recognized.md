@@ -18,7 +18,7 @@ If the app is not recognized:
 - On Mac, the output of `/Applications/net.downloadhelper.coapp.app/Contents/MacOS/vdhcoapp --info`
 - On Windows, open a CMD shell, go to the install directory, and type `vdhcoapp.exe --info`
 - On Linux, your sandbox mechanism (if any): flatpak/snap/…
-- On Linux, the output of `/opt/vdhcoapp/vdhcoapp --info`
+- On Linux, the output of `/opt/vdhcoapp/vdhcoapp --info` (or `~/.local/share/vdhcoapp/vdhcoapp --info` if it was install with the script)
 
 If the download video is not valid or missing audio:
 
@@ -73,8 +73,15 @@ First, make sure Ubuntu and Firefox are up to date. Firefox 122 on Ubuntu 22.04 
 
 Most of the time, the issue is a missed prompt. Firefox should have showed you a prompt to allow the coapp to communicate with the extension. Some people miss the prompt, or the prompt just never shows up. There's no user interface to change that setting. To solve this, run these commands (even if you don't use Flatpak):
 
-```
+```bash
+~/.local/share/vdhcoapp/vdhcoapp install
+# or (depending how it was installed)
 /opt/vdhcoapp/vdhcoapp install # (not as root! Don't use sudo)
+```
+
+Followed by:
+
+```
 sudo apt-get install -y flatpak
 flatpak permission-set webextensions net.downloadhelper.coapp snap.firefox yes
 ```
@@ -91,6 +98,20 @@ Then restart *apparmor.service* and *Firefox*.
 
 ## Linux (all)
 
-- Run `/opt/vdhcoapp/vdhcoapp install` (**not as root! Don't use sudo**) to re-register the app.
-- Move to the installation folder of the coapp in your terminal, and run: `/opt/vdhcoapp/vdhcoapp --info`. It will run some diagnostic operations.
+- To re-register the app, run;
+
+```bash
+~/.local/share/vdhcoapp/vdhcoapp install
+# or (depending how it was installed)
+/opt/vdhcoapp/vdhcoapp install # (not as root! Don't use sudo)
+```
+
+- To run diagnostics:
+
+```bash
+~/.local/share/vdhcoapp/vdhcoapp --info
+# or (depending how it was installed)
+/opt/vdhcoapp/vdhcoapp --info
+```
+
 - do not install vdhcoapp within the `/usr/` directory, it won't be detected by your browser. [See here why](https://github.com/aclap-dev/vdhcoapp/issues/160#issuecomment-1780765719).
