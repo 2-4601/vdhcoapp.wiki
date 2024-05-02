@@ -8,7 +8,14 @@ You have 2 options:
 
 ### By using the builtin tool
 
+You can find this tool in the settings panel, at the very bottom.
+
+---
+
 <img width="567" alt="Screenshot 2024-05-02 at 16 51 10" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/b8859f81-cb08-47d5-99ed-3c77f3cc3d2d">
+
+---
+
 
 Once you are done filling up the different text fields, make sure your translation "looks" ok. We recommend that you pin Video DownloadHelper in the sidebar, and as you write your translation, the text should automatically update.
 
@@ -16,4 +23,4 @@ Once it looks all good, click on the export button. A `<language>.toml` file wil
 
 ### By doing a pull request
 
-We do not recommend this method unless you are comfortable with Git & Github. All you need is to do a Pull Request for your language right here: https://github.com/aclap-dev/vdhlocales
+We do not recommend this method unless you are comfortable with Git & Github: do a pull request for your language right here: https://github.com/aclap-dev/vdhlocales - after review, we will merge.
