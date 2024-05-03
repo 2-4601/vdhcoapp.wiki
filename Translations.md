@@ -19,7 +19,9 @@ You can find this tool in the settings panel, at the very bottom.
 
 Once you are done filling up the different text fields, make sure your translation "looks" ok. We recommend that you pin Video DownloadHelper in the sidebar, and as you write your translation, the text should automatically update.
 
-Once it looks all good, click on the export button. A `<language>.toml` file will be created. You can then upload it here: https://github.com/aclap-dev/video-downloadhelper/discussions/categories/language-translation - that's it :)
+Once it looks all good, click on the export button. A `<language>.toml` file will be created.
+
+You can then create a new post [here](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/language-translation), and attach the `<language>.toml` file you've just created - that's it :)
 
 ### By doing a pull request
 
