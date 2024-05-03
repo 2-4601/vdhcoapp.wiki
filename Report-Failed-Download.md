@@ -1,6 +1,6 @@
 Sadly, sometimes Video DownloadHelper fails at downloading a video 😓.
 
-It would help a lot if you could report the issues 🙏
+It would help a lot if you could report the issue 🙏
 
 To do so:
 
