@@ -6,7 +6,7 @@ Effective beta testing relies on user feedback. We encourage beta testers to rep
 
 ## Install
 
-[![Beta For Firefox](https://img.shields.io/badge/Beta_For_Firefox-red?style=for-the-badge&logo=firefox&logoColor=white)](https://downloadhelper.net/data/vdh-mozilla-beta-latest.xpi)
+[![Beta For Firefox](https://img.shields.io/badge/Beta_For_Firefox-red?style=for-the-badge&logo=firefox&logoColor=white)](https://downloadhelper.net/vdh-mozilla-beta.xpi)
 
 [![Beta For Chrome](https://img.shields.io/badge/Beta_For_Chrome-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/video-downloadhelper-beta/pfoiagbblcbmognbkekfpodpidedkmcc)
 
