@@ -21,7 +21,7 @@ Some operations required by Video DownloadHelper cannot be performed from within
 ## Download for MacOS 10.15 and above
 
 [![MacOS Intel](https://img.shields.io/badge/Intel-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac-x86_64-installer.pkg)
-[![MacOS Apple Silicon M1/M2/…](https://img.shields.io/badge/Apple%20Silicon-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac-arm64-installer.pkg)
+[![MacOS Apple Silicon M1/M2/…](https://img.shields.io/badge/Apple%20M1%2FM2%2F%E2%80%A6-grey?style=for-the-badge&logo=apple&label=MacOS&labelColor=black)](https://github.com/aclap-dev/vdhcoapp/releases/latest/download/vdhcoapp-mac-arm64-installer.pkg)
 
 If you prefer a DMG, you can find them [here](https://github.com/aclap-dev/vdhcoapp/releases/latest), please start the app at least once to trigger the registration mechanism (not necessary for Pkg).
 
