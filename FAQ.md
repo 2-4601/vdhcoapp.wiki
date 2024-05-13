@@ -1,4 +1,4 @@
-### Video DownloadHelper does not seem to work on site XXXX, what to do ?
+## Video DownloadHelper does not seem to work on site XXXX, what to do ?
 
 There is probably nothing we can do right now to make VDH work on this site, but having data about this issue is very important to us in order to make Video DownloadHelper improve in the next version.
 
@@ -6,7 +6,7 @@ Please go to [the support forum](https://github.com/aclap-dev/video-downloadhelp
 
 [Go to discussion](https://groups.google.com/d/msg/video-downloadhelper-q-and-a/cxBm8mwSnOM/u7o_ZQD2CAAJ)
 
-### On a specific site, the downloaded file has no audio (or only audio and no video) ?
+## On a specific site, the downloaded file has no audio (or only audio and no video) ?
 
 It could be 2 things: either this is an issue with your local audio/video player, or Video DownloadHelper really only downloaded the audio or video part of the media.
 
@@ -16,7 +16,7 @@ If the former did not work for you, then there is a good chance Video DownloadHe
 
 [Go to discussion](https://groups.google.com/d/msg/video-downloadhelper-q-and-a/iJhs2hDeatA/iZFflLuhAgAJ)
 
-### Why don't I see the Video DownloadHelper 3 balls icon in the toolbar ?
+## Why don't I see the Video DownloadHelper 3 balls icon in the toolbar ?
 
 If Video DownloadHelper is installed, the icon may just have been hidden from the toolbar. Just [pin it](Lost-icon).
 
@@ -26,19 +26,19 @@ If you are on Chrome, in an incognito window, you need to perform a specific act
 
 If the former did not help, please check the [support forum](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a)
 
-### I have a Video DownloadHelper for Firefox license, how can i use it on Chrome or Edge ?
+## I have a Video DownloadHelper for Firefox license, how can i use it on Chrome or Edge ?
 
 Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
 
-### I have a Video DownloadHelper for Chrome license, how can i use it on Firefox or Edge ?
+## I have a Video DownloadHelper for Chrome license, how can i use it on Firefox or Edge ?
 
 Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
 
-### I have a Video DownloadHelper for Edge license, how can i use it on Chrome or Firefox ?
+## I have a Video DownloadHelper for Edge license, how can i use it on Chrome or Firefox ?
 
 Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
 
-### Why doesn't Video DownloadHelper for Chrome allow downloading videos from YouTube ?
+## Why doesn't Video DownloadHelper for Chrome allow downloading videos from YouTube ?
 
 Google does not allow Chrome extensions to download videos from YouTube. If we made Video DownloadHelper for Chrome download YouTube videos, our extension would be taken out of the Chrome WebStore.
 
@@ -46,7 +46,7 @@ To download Videos from YouTube, you should consider installing [Firefox](https:
 
 [Go to discussion](https://groups.google.com/d/msg/video-downloadhelper-q-and-a/Gw1K5K5eUqs/_5VdsESYBgAJ)
 
-### I Lost my license how i can get it back ?
+## I Lost my license how i can get it back ?
 
 For EVERYONE who lost their license key:
 
@@ -56,6 +56,6 @@ Please note that licenses for Chrome, Firefox and Edge cannot be used interchang
 
 For any other questions about licenses [please contact us](https://github.com/aclap-dev/video-downloadhelper/wiki/I-need-help#license-problem).
 
-### I cannot find an answer to my question in this FAQ. What do i do ?
+## I cannot find an answer to my question in this FAQ. What do i do ?
 
 Go to [Video DownloadHelper support forum](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a) and make searches from there. If you cannot find an answer, please feel free to create a new topic and provide appropriate details about your issue.
