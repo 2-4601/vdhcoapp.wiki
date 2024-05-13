@@ -26,17 +26,9 @@ If you are on Chrome, in an incognito window, you need to perform a specific act
 
 If the former did not help, please check the [support forum](https://github.com/aclap-dev/video-downloadhelper/discussions/categories/help-and-q-a)
 
-## I have a Video DownloadHelper for Firefox license, how can i use it on Chrome or Edge ?
+## I have a Video DownloadHelper for Firefox/Chrome/Edge license, can i use it with Firefox/Chrome/Edge ?
 
-Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
-
-## I have a Video DownloadHelper for Chrome license, how can i use it on Firefox or Edge ?
-
-Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
-
-## I have a Video DownloadHelper for Edge license, how can i use it on Chrome or Firefox ?
-
-Sorry you cannot. Licenses are specific to browsers: Firefox, Chrome and Edge and cannot be used interchangeably.
+You cannot use a browser license with another browser. Licenses are specific to browsers: Firefox, Chrome and Edge cannot be used interchangeably.
 
 ## Why doesn't Video DownloadHelper for Chrome allow downloading videos from YouTube ?
 
