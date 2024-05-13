@@ -1,4 +1,4 @@
-In some rare cases, antiviruses flag the CoApp. This is a false positive. You don't have to trust our word for it: this software is OpenSource, anyone can look at the source code. See for yourself: https://github.com/aclap-dev/vdhcoapp/. You can build it yourself if you have no trust in our builds.
+In some rare cases, antiviruses flag the CoApp. This is a false positive. You don't have to trust our word for it: this software is OpenSource, anyone can look at the source code. See for yourself: [source code is on Github](https://github.com/aclap-dev/vdhcoapp/). You can build it yourself if you have no trust in our builds.
 
 _If you encounter an antivirus issue, you need to allow the .exe files to be executed, and also allow TCP connections from these .exe files._
 
