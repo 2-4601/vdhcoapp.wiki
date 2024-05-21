@@ -5,4 +5,4 @@ You need Video DownloadHelper version 9.0.1.15 and above.
 3. Try to reproduce the problem you want to debug.
 4. Then click `Update`
 
-You can then save the logs and share them with us.
+You can then `Save Logs` and share the file with us.
