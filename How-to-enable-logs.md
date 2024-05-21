@@ -1,4 +1,4 @@
-You need Video DownloadHelper version 9.0.1.15 and above.
+You need Video DownloadHelper version 9.0.1.16 and above.
 
 1. Go to: https://www.downloadhelper.net/debugger
 2. Click `Toggle Debugger`. Wait. Then click `Restart Addon`.
