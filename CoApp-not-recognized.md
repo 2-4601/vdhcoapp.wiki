@@ -3,7 +3,7 @@
 If the coapp is not recognised by the extension, here are a few things you can try:
 
 - Try the latest coapp. You will find the download links [here](CoApp-Installation).
-- If you use Edge, make sure to install the addon from the Microsoft store, not the Google store. See relevant links [here](https://www.downloadhelper.net/install).
+- If you use Edge, make sure to install the addon from the Microsoft store, not the Google store. See relevant link [here](https://www.downloadhelper.net/).
 
 ## If you're [reporting an issue](https://github.com/aclap-dev/video-downloadhelper/discussions), please read this first
 
