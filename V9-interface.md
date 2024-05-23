@@ -1,6 +1,6 @@
 # Legacy UI
 
-If you are not satisfied with the new interface coming with V9, you can still roll back to the old one.
+If you're not happy with the new V9 interface, you can always go back to the old one.
 
 Open the popup or side bar, go to **Settings**
 
