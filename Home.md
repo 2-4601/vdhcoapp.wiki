@@ -6,7 +6,7 @@ Video DownloadHelper is an extension for your browser which uses an additional p
 
 This is our logo.
 
-![logoVDH](https://github.com/aclap-dev/video-downloadhelper/assets/368367/5970085c-f9d8-4e21-9990-1bf4e0e803dc)
+![cropped-128](https://github.com/aclap-dev/video-downloadhelper/assets/373579/1ddb240a-be2b-42a2-8813-e8d130fdb123)
 
 # Installation
 
