@@ -4,15 +4,16 @@ If you're not happy with the new V9 interface, you can always go back to the old
 
 Open the popup or side bar, go to **Settings**
 
-<img width="423" alt="settings" src="https://github.com/aclap-dev/video-downloadhelper/assets/368367/1af0d24e-b213-47f8-877d-32b634549b79">
+<img width="352" alt="1" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/4cd80fd0-0c33-49d8-a2d3-f1db357b72ee">
 
 Then **More Settings**
 
-<img width="419" alt="more settings" src="https://github.com/aclap-dev/video-downloadhelper/assets/368367/df8e2b43-0874-4a6b-9673-2b55becd12b2">
+<img width="352" alt="2" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/795d621e-cc70-4cc0-a159-e0f1687968e7">
 
 Near the bottom you'll find a **Use legacy UI** checkbox
 
-<img width="429" alt="legacy ui" src="https://github.com/aclap-dev/video-downloadhelper/assets/368367/c5071385-c4ba-4741-bd29-bbaf6b31db40">
+<img width="352" alt="3" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/54aad8c1-7a43-47e4-9073-b7ae0ae6f783">
+
 
 # New UI
 
