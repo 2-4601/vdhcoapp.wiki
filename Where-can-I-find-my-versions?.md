@@ -1,10 +1,11 @@
 If you ask for help, you will need to share the versions you are using.
 
-The easy way to do it is to open the settings page
+The easy way to do it is to open the settings page then click on the copy button and paste the text in our forum.
 
-![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/6c3116b4-52d1-44c6-8785-7fd24c4f537b)
+Like this:
 
-On the first page of the settings, you'll find all the information we need. If you have a recent version, you'll find a button at the top right of the page to copy the information, then paste it where you need it. If you don't have this button, you can unfold the first three sections and copy the content, or take a screenshot.
+<img width="352" alt="1" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/ed940850-16a4-42f2-b54d-4b03246dcce0">
 
-![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/00dcbd22-aa5b-4346-bc9b-5018f13c7897)
+<img width="352" alt="2" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/792b967a-cf8e-4e6f-a2aa-bdd409ee3bd6">
 
+<img width="352" alt="3" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/697a779b-bc8f-4488-9a76-b0c7a264de1a">
