@@ -38,7 +38,7 @@ We sell **lifetime user licenses**.
 
 This means that you can use it on all your computers for as long as you are the end user, with no time limit. There are no additional costs. 
 
-To preserve your licence, a simple check is carried out every 8 validations: you'll receive an email with a link to confirm that it's really you. Simply click on this link to unlock your licence. 
+To preserve your license, a simple check is carried out every 8 validations: you'll receive an email with a link to confirm that it's really you. Simply click on this link to unlock your license. 
 
 ## Purchase premium
 
@@ -51,6 +51,8 @@ Every browser premium is a separate product with different prices and features.
 ## Register your premium
 
 Once you received our email, you just need to go to the VDH Settings page, there is a dedicated section to paste and validate your license key.
+
+If you are using V9 new UI, please [read this](https://github.com/aclap-dev/video-downloadhelper/wiki/V9-interface#validate-your-license-key)
 
 ![image](https://github.com/aclap-dev/video-downloadhelper/assets/368367/6c3116b4-52d1-44c6-8785-7fd24c4f537b)
 
