@@ -43,5 +43,3 @@ If it is an old Chrome license missing key issue, [here is the solution](Old-Chr
 # Contact
 
 If you purchased a license less 12 months ago, you can get email support from the support email address that you got in your registration mail.
-
-If you are contacting us for a partnership opportunity, please [use this link](https://www.downloadhelper.net/partnership).
