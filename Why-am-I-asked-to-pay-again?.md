@@ -1,4 +1,4 @@
-We sell lifetime licenses, I you have purchased once for a browser, **you don't have to pay again** for this browser.
+We sell lifetime licenses, if you have purchased once for a browser, **you don't have to pay again** for this browser.
 
 ## So what happens?
 
