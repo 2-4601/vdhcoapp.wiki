@@ -2,7 +2,7 @@ We sell lifetime licenses, if you have purchased once for a browser, **you don't
 
 ## So what happens?
 
-Your license validation is stored in local storage, so if for any reason this info has been erased (browser settings, cleaners...), we don't know you are premium.
+Your license key is stored in local storage, so if for any reason this info has been erased (browser settings, cleaners...), we don't know you are premium.
 
 That's why the extension proposes to purchase a premium.
 
