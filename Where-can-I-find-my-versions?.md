@@ -13,3 +13,6 @@ Like this:
 ---
 
 <img width="352" alt="3" src="https://github.com/aclap-dev/video-downloadhelper/assets/373579/697a779b-bc8f-4488-9a76-b0c7a264de1a">
+
+
+⚠ IMPORTANT ⚠ : If you chose "Remember history" some details of your downloads might be copied as well at the bottom of the text. Just remove them, it's not needed. We will fix that.
