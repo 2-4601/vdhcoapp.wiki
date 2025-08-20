@@ -1,0 +1,1 @@
+You're using Video DownloadHelper V9 Legacy. Getting Premium license for this version is not supported anymore. Please update to the most recent version of Video DownloadHelper: https://downloadhelper.net/
