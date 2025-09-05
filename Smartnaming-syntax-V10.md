@@ -17,6 +17,9 @@ url = "bar.com"
 max_length = 99
 template = "%title-%hostname-%selector"
 selector = "h2.title"
+
+# Etc. Add as many rules as you want.
+
 ```
 
 The first part is the default rules for all websites. You can set the `max_length` and the `template`. VDH use the value `template` of template to create file. If `template` is `myvideo`, then all video files will be named `myvideo.mp4`. If `template` is `myvideo-%title`, video files will named `myvideo-title-of-webpage.mp4`. You can see that the default value is juste the title of the page with a maximum size of 64 characters.
