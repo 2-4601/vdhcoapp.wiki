@@ -1,4 +1,4 @@
-The smartnaming file describes how the filename of a video is built.
+The smartnaming file describes how the filename of a video is constructed.
 
 * `max_length` is the maximum filename size
 * `template` is the format of the filename. This can include 3 components:
