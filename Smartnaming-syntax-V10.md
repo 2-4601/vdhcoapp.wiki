@@ -8,11 +8,11 @@ Here is a valid file:
 max_length = 64
 template = "%title"
 
-[[rule]] # First rule
+[[rule]] # First rule - only for pages hosted under foo.com domain
 url = "foo.com"
 template = "foobar-%title"
 
-[[rule]] # Second rule
+[[rule]] # Second rule - only for pages hosted under bar.com domain
 url = "bar.com"
 max_length = 99
 template = "%title-%hostname-%selector"
