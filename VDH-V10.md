@@ -5,7 +5,7 @@ Version 10 of VDH comes with many pros, and a few cons:
 Pros:
 - **No need for CoApp**. Many of our users had trouble with the CoApp (antivirus, unsupported CPUs, old OS unsupported, etc) - V10 was design to address all these concerns.
 - **Faster downloads**. We can now use the browser cache.
-- **Broader download support**. We can now use browser cookies and headers for downloads, making downloads more lot likely to succeed.
+- **Broader download support**. We can now use browser cookies and headers for downloads, making downloads lot more likely to succeed.
 
 Cons:
 - We can only download the video in the browser download folder (browser limitation).
