@@ -1,5 +1,7 @@
 The _smartnaming file_ describes how the filename of a video is constructed.
 
+This file follows the [TOML](https://en.wikipedia.org/wiki/TOML) format.
+
 Here is a valid file:
 
 ```toml
