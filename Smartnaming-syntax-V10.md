@@ -8,17 +8,17 @@ Here is a valid file:
 
 # Default rule
 max_length = 64
-template = "%title"
+template = '%title'
 
 [[rule]] # First rule - only for pages hosted under foo.com domain
-url = "foo.com"
-template = "foobar-%title"
+url = 'foo.com'
+template = 'foobar-%title'
 
 [[rule]] # Second rule - only for pages hosted under bar.com domain
-url = "bar.com"
+url = 'bar.com'
 max_length = 99
-template = "%title-%hostname-%selector"
-selector = "h2.title"
+template = '%title-%hostname-%selector'
+selector = 'h2.title'
 
 # Etc. Add as many rules as you want.
 
