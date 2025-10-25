@@ -15,7 +15,7 @@ If V10 doesn't work the way you want, V9 is still available right here: https://
 
 ## Restore purchase
 
-If you need to re validate your license, V10 don't use license keys anymore. Your link to your purchase is your email address. You will need to use the "Restore purchase" procedure.
+If you need to revalidate your license, please note that V10 no longer uses license keys. Your purchase is linked to your email address. You will need to use the 'Restore purchase' procedure.
 
 If any problem, please contact us at licenses@downloadhelper.net
 
