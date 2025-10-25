@@ -52,6 +52,8 @@ Every browser premium is a separate product with different prices and features.
 
 Once you received our email, you just need to go to the VDH Settings page, there is a dedicated section to paste and validate your license key.
 
+If you are using V10, please [read this](https://github.com/aclap-dev/video-downloadhelper/wiki/VDH-V10#restore-purchase)
+
 If you are using V9 new UI (current), please [read this](https://github.com/aclap-dev/video-downloadhelper/wiki/V9-interface#validate-your-license-key)
 
 If you are still using V8 (legacy), please [read this](https://github.com/aclap-dev/video-downloadhelper/wiki/V8-interface-(legacy)#register-your-premium-key)
