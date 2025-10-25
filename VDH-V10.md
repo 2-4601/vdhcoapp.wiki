@@ -12,3 +12,15 @@ Cons:
 - `Download As…` dialog only shows *after* the download has finished.
 
 If V10 doesn't work the way you want, V9 is still available right here: https://github.com/aclap-dev/video-downloadhelper/wiki/Older-versions
+
+## Restore purchase
+
+If you need to re validate your license, V10 don't use license keys anymore. Your link to your purchase is your email address. You will need to use the "Restore purchase" procedure.
+
+If any problem, please contact us at licenses@downloadhelper.net
+
+<img width="600"  alt="restore purchase" src="https://github.com/user-attachments/assets/17a3c349-ddc9-4dba-9b7a-f333b44dfd36" />
+
+
+
+
