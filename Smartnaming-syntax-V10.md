@@ -39,3 +39,25 @@ The second part is made of `[[rule]]` blocks. Each block can define:
 **One rule starts with `[[rule]]`.**
 
 The priority of a rule is defined by its position in the file. Top rules have higher priorities.
+
+## Advanced - replace mode
+
+Within a rule, you can add a "replace" section:
+
+```toml
+replace = [
+  { from = 'foo', to = 'bar' }
+]
+```
+
+This will replace the work `foo` with `bar`.
+
+This supports regular expressions:
+
+```toml
+replace = [
+  { from = '\.([^\s]+)', to = 'dot $1' }
+]
+```
+
+Please note, for regular experessions, that you need to use single quotes (`'` not `"`).
