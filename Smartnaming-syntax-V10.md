@@ -40,7 +40,13 @@ The second part is made of `[[rule]]` blocks. Each block can define:
 
 The priority of a rule is defined by its position in the file. Top rules have higher priorities.
 
-## Advanced - replace mode
+## Advanced
+
+#### For document title
+
+you can add `force_doc_title = true` to bypass the meta title tag detection (use `document.title` instead of `og:title`).
+
+### replace mode
 
 Within a rule, you can add a "replace" section:
 
