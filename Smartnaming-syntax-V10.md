@@ -12,7 +12,10 @@ template = '%title'
 
 [[rule]] # First rule - only for pages hosted under foo.com domain
 url = 'foo.com'
-template = 'foobar-%title'
+template = 'foobar-%title' # Filename template
+
+# Will save file Downloads/foo/ directory - on available in 10.0.286 and above.
+directory = 'foo'
 
 [[rule]] # Second rule - only for pages hosted under bar.com domain
 url = 'bar.com'
@@ -66,4 +69,4 @@ replace = [
 ]
 ```
 
-Please note, for regular experessions, that you need to use single quotes (`'` not `"`).
+Please note, for regular expressions, that you need to use single quotes (`'` not `"`).
