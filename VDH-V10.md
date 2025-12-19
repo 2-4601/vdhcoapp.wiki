@@ -11,6 +11,8 @@ Cons:
 - We can only download the video in the browser download folder (browser limitation).
 - `Download As…` dialog only shows *after* the download has finished.
 
+Edit 12/19/25 For these cons, there is now a workaround : https://github.com/aclap-dev/video-downloadhelper/discussions/2889
+
 If V10 doesn't work the way you want, V9 is still available right here: https://github.com/aclap-dev/video-downloadhelper/wiki/Older-versions
 
 ## Restore purchase
