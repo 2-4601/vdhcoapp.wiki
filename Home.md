@@ -29,6 +29,8 @@ The CoApp is the same for all browsers:
 
 [![Download CoApp](https://img.shields.io/badge/download-coapp-orange?style=for-the-badge&logoColor=orange)](https://github.com/aclap-dev/video-downloadhelper/wiki/CoApp-Installation)
 
+⚠️ Since V10, CoApp is not needed anymore.
+
 # Go Premium
 
 We sell **lifetime user licenses**.
