@@ -19,9 +19,9 @@ Install the extension for your browser(s) :
 
 [![Download For Edge](https://img.shields.io/badge/Download_For_Edge-purple?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper/jmkaglaafmhbcpleggkmaliipiilhldn)
 
-If you are interested, Beta versions are also available.
+If you are interested, Rapid Release for Firefox is some kind of beta channel, it's the fastest way to get the latest improvements.
 
-[![Become a beta tester](https://img.shields.io/badge/become_a_beta_tester-yellow?style=for-the-badge&logoColor=yellow)](https://github.com/aclap-dev/video-downloadhelper/wiki/Beta-versions/)
+[![Use Rapid Release](https://img.shields.io/badge/use_rapid_release-yellow?style=for-the-badge&logoColor=yellow)](https://v10.downloadhelper.net/rapid)
 
 ## 2. The CoApp (< V10 only)
 
