@@ -2,15 +2,12 @@ Welcome to the download-helper wiki!
 
 # What is it?
 
-Video DownloadHelper is an extension for your browser which uses an additional piece of software, what we call the **CoApp**.
-
+Video DownloadHelper is an extension for your browser.
 This is our logo.
 
 ![cropped-128](https://github.com/aclap-dev/video-downloadhelper/assets/373579/1ddb240a-be2b-42a2-8813-e8d130fdb123)
 
 # Installation
-
-You have 2 quick installations to do:
 
 ## 1. The extension
 
@@ -26,7 +23,7 @@ If you are interested, Beta versions are also available.
 
 [![Become a beta tester](https://img.shields.io/badge/become_a_beta_tester-yellow?style=for-the-badge&logoColor=yellow)](https://github.com/aclap-dev/video-downloadhelper/wiki/Beta-versions/)
 
-## 2. The CoApp
+## 2. The CoApp (< V10 only)
 
 The CoApp is the same for all browsers:
 
