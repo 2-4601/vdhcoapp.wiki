@@ -43,7 +43,7 @@ To preserve your license, a simple check is carried out every 8 validations: you
 
 Every browser premium is a separate product with different prices and features.
 
-- [Firefox premium](https://www.downloadhelper.net/convert?browser=firefox)
+- [Firefox premium](https://v10.downloadhelper.net/premium)
 - [Chrome premium](https://v10.downloadhelper.net/premium) (no Youtube)
 - [Edge premium](https://v10.downloadhelper.net/premium)
 
